@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J49" info="Bejelentés a magánfőzött párlat előállításáról" mainDocumentId="NAV_J49" major="1" minor="10" mukodesiMod="NORMAL" name="NAV_J49" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Bejelentés a magánfőzött párlat előállításáról" webName="NAV_J49" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J49" info="Bejelentés a magánfőzött párlat előállításáról" mainDocumentId="NAV_J49" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_J49" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Bejelentés a magánfőzött párlat előállításáról" webName="NAV_J49" webOnell="false">
     <Form id="NAV_J49" name="NAV_J49" webDefaultLength="4" webInfo="Bejelentés a magánfőzött párlat előállításáról" webName="NAV_J49">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -195,7 +195,7 @@
                 <Field id="0A0001G011A" label="Jelen bejelentés alapján előállítani kívánt párlat mennyisége literben" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IGENY_DB" webLength="1" wId="FG5_H1_F1" calculated="false" default="false" help="D_31057.html" irids="3" mask="##" maxLength="2" metaType="2"/>
             </Layout>
             <Layout type="HORIZONTAL" wId="FG5_H2">
-                <Field id="0A0001G012A" label="Tárgyévben a származási igazolás kiállítását megelőzően – a magánfőző  által tett bejelentetések szerint – előállított párlat mennyisége literben" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="KORABBI_DB" webLength="1" wId="FG5_H2_F1" calculated="false" default="false" help="D_31058.html" irids="3" mask="##" maxLength="2" metaType="2"/>
+                <Field id="0A0001G012A" label="Tárgyévben a származási igazolás kiállítását megelőzően – a magánfőző  által tett bejelentések szerint – előállított párlat mennyisége literben" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="KORABBI_DB" webLength="1" wId="FG5_H2_F1" calculated="false" default="false" help="D_31058.html" irids="3" mask="##" maxLength="2" metaType="2"/>
             </Layout>
             <Layout type="HORIZONTAL" wId="FG5_H3">
                 <Field id="0A0001G013A" label="Tárgyévben a magánfőző által előállított párlat mennyisége összesen" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="OSSZ_DB" webLength="1" wId="FG5_H3_F1" calculated="true" default="false" help="D_31059.html" irids="3" mask="##" maxLength="2" metaType="2"/>
@@ -207,6 +207,32 @@
                 <Layout type="INLINE" wId="FG6_G1_I1">
                     <Layout fixGrid="false" grid="7" type="INLINE_GROUP_HORIZONTAL" wId="FG6_G1_I1_IGH1">
                         <Field id="0A0001G014A" label="A magánfőzésre vonatkozó jogszabályi feltételeknek megfelelek" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="NYILATKOZAT" webLength="3" wId="FG6_G1_I1_IGH1_F1" calculated="false" default="false" help="D_31060.html" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120027" name="Aláírás" wId="FG7">
+            <Fid>0A0001H0117ZA</Fid>
+            <Fid>0A0001H001A</Fid>
+            <Fid>0A0001H0119ZA</Fid>
+            <Fid>0A0001H002A</Fid>
+            <Fid>0A0001H003A</Fid>
+            <Layout type="GROUP" wId="FG7_G1">
+                <Layout type="INLINE" wId="FG7_G1_I1">
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG7_G1_I1_IG1">
+                        <Field id="0A0001H0117ZA" label="Aláírás helysége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="KELTHELY" webLength="5" wId="FG7_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG7_G1_I1_IG2">
+                        <Field id="0A0001H001A" label="Dátum (ÉÉÉÉ.HH.NN.)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="KELTDATUM" webLength="3" wId="FG7_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG7_G1_I1_IG3">
+                        <Field id="0A0001H0119ZA" label="Bejelentő azonosító:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="BEJELENTO" webLength="3" wId="FG7_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG4">
+                        <Field id="0A0001H002A" label="Bejelentett, a nyomtatvány aláírására jogosult állandó meghatalmazás jelölése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="ALLANDOMEGHATALMAZOTT" webLength="4" wId="FG7_G1_I1_IG4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG5">
+                        <Field id="0A0001H003A" label="Eseti meghatalmazás csatolásának jelölése " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="CSATOLTA" webLength="4" wId="FG7_G1_I1_IG5_F1" calculated="false" default="false" irids="9" metaType="4"/>
                     </Layout>
                 </Layout>
             </Layout>
@@ -3599,7 +3625,6 @@
             <Value>Királyszentistván;8195</Value>
             <Value>Litér;8196</Value>
             <Value>Veszprém;8200</Value>
-            <Value>Nagyvázsony;8200</Value>
             <Value>Veszprém;8201</Value>
             <Value>Veszprém;8202</Value>
             <Value>Veszprém;8204</Value>
@@ -4881,6 +4906,9 @@
                     <FieldGroupId>120016</FieldGroupId>
                     <FieldGroupId>120020</FieldGroupId>
                 </MenuItem>
+                <MenuItem help="M_120026.html" id="120026" leaf="true" name="Aláírás" parentId="ROOT_MENUITEM" pos="4" wizard="false">
+                    <FieldGroupId>120027</FieldGroupId>
+                </MenuItem>
             </MenuItem>
             <TileMenus>
                 <TileMenuItem id="120001"/>
@@ -4888,119 +4916,131 @@
                 <TileMenuItem id="120012"/>
             </TileMenus>
         </Menu>
-        <Message id="1" msgLevel="fatalerror">
+        <Message id="1" msgLevel="warning">
+            <CalcId>68</CalcId>
+            <Msg>Csak azonosítás nélküli belépéskor tölthető az Aláírás mezőcsoport. (Hibakód=&lt;68&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
             <CalcId>42</CalcId>
             <Msg>[Azonosító adatok/Levelezési címe (ha lakcímtől eltér)] A levelezési cím részt elkezdte kitölteni. Ebben az esetben kötelező kitölteni a az irányítószám, település, közterület neve,  jellege, házszám mezőket is.  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="2" msgLevel="fatalerror">
+        <Message id="3" msgLevel="fatalerror">
             <CalcId>51</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Desztillálóberendezés adatai] Ha a desztillálóberendezés tárolási, használati helye mezőt elkezdte kitölteni, akkor az irányítószám, település, közterület neve,  jellege, házszám mezőket is kötelező kitölteni!  (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="3" msgLevel="fatalerror">
+        <Message id="4" msgLevel="fatalerror">
             <CalcId>57</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Párlat mennyiségére vonatkozó adatok] tárgyévben a magánfőző által előállított párlat mennyisége összesen rovatban a megengedett 86 liternél nagyobb mennyiség szerepel.  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
-        <Message id="4" msgLevel="warning">
+        <Message id="5" msgLevel="warning">
             <CalcId>49</CalcId>
             <Msg>[Bejelentés azonosítása/Bejelentés azonosítása] Az újraküldés felhívás alapján mezőt csak akkor töltse ki, ha arra vonatkozó felszólító levelet kapott a NAV-tól!  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
-        <Message id="5" msgLevel="warning">
+        <Message id="6" msgLevel="warning">
             <CalcId>50</CalcId>
             <Msg>[Bejelentés azonosítása/Bejelentés azonosítása] A hivatkozott ügyszám mezőt csak akkor töltse ki, ha arra vonatkozó felszólító levelet kapott a NAV-tól!  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
-        <Message id="6" msgLevel="error">
+        <Message id="7" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="7" msgLevel="fatalerror">
+        <Message id="8" msgLevel="fatalerror">
             <CalcId>28</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adóazonosító jele hibás! (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="8" msgLevel="fatalerror">
+        <Message id="9" msgLevel="fatalerror">
             <CalcId>34</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adóazonosító jel alapján nem töltötte be a 18. évét!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="error">
+        <Message id="10" msgLevel="error">
             <CalcId>29</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adóazonosító jele mező kitöltése kötelező! (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="fatalerror">
+        <Message id="11" msgLevel="fatalerror">
             <CalcId>35</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A neve mező kitöltése kötelező! (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="fatalerror">
+        <Message id="12" msgLevel="fatalerror">
             <CalcId>36</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A lakcímhez tartozó irányítószám mezőt kötelező kitölteni!  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="fatalerror">
+        <Message id="13" msgLevel="fatalerror">
             <CalcId>37</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az irányítószámnak nagyobbnak kell lennie, mint 999!    (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="fatalerror">
+        <Message id="14" msgLevel="fatalerror">
             <CalcId>38</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A lakcímhez tartozó város/község mezőt kötelező kitölteni!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>39</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A közterület neve mezőt kötelező kitölteni!  (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>40</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A közterület jellege mezőt kötelező kitölteni!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>41</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A házszám mezőt kötelező kitölteni!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>43</CalcId>
             <Msg>[Azonosító adatok/Levelezési címe (ha lakcímtől eltér)] Az irányítószámnak nagyobbnak kell lennie, mint 999!    (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="19" msgLevel="fatalerror">
             <CalcId>46</CalcId>
             <Msg>[Bejelentés azonosítása/Bejelentés azonosítása] Ha a hivatkozott ügyszám mezőben szerepel adat, akkor az újraküldés felhívás alapján mezőben jelölésnek kell szerepelnie.  (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="20" msgLevel="fatalerror">
             <CalcId>44</CalcId>
             <Msg>[Bejelentés azonosítása/Bejelentés azonosítása] Ha az újraküldés felhívás alapján mezőben jelölés szerepel, akkor a hivatkozott ügyszám mezőt kötelező kitölteni!  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="fatalerror">
+        <Message id="21" msgLevel="fatalerror">
             <CalcId>48</CalcId>
             <Msg>[Bejelentés azonosítása/Bejelentés azonosítása] A hivatkozott ügyszám hibás!  (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="fatalerror">
+        <Message id="22" msgLevel="fatalerror">
             <CalcId>52</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Desztillálóberendezés adatai] Az irányítószámnak nagyobbnak kell lennie, mint 999!    (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>53</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Desztillálóberendezés adatai] A desztillálóberendezés önkormányzati regisztrációs száma mezőt kötelező kitölteni. Ha önkormányzati regisztrációs számmal nem rendelkezik, akkor a mezőbe a "NINCS" szót kell beírni!  (Hibakód=&lt;M032&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>54</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Párlat mennyiségére vonatkozó adatok] Jelen bejelentés alapján előállítani kívánt párlat mennyisége literben mezőt kötelező kitölteni!  (Hibakód=&lt;M033&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>55</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Párlat mennyiségére vonatkozó adatok] Jelen bejelentés alapján előállítani kívánt párlat mennyisége literben mezőben a megengedett 86 liternél több szerepel!  (Hibakód=&lt;M034&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>56</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Párlat mennyiségére vonatkozó adatok] A tárgyévben a származási igazolás kiállítását megelőzően, a magánfőző által tett bejelentetések szerint, előállított párlat mennyisége literben mezőt kötelező kitölteni!  (Hibakód=&lt;M035&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>59</CalcId>
             <Msg>[Párlat előállításra vonatkozó adatok/Nyilatkozat] A magánfőzésre vonatkozó jogszabályi feltételeknek megfelelek mezőt kötelező kitölteni!  (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
-            <CalcId>61</CalcId>
-            <Msg>Hibás a dátum!   (Hibakód=&lt;842660/M051&gt;)</Msg>
-        </Message>
         <Message id="28" msgLevel="fatalerror">
+            <CalcId>61</CalcId>
+            <Msg>[Aláírás/Aláírás] Hibás a dátum! (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="warning">
+            <CalcId>66</CalcId>
+            <Msg>[Aláírás/Aláírás] Ha a bejelentést állandó meghatalmazottként adja, akkor töltse ki a mezőt!  (Hibakód=&lt;M054&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="warning">
+            <CalcId>67</CalcId>
+            <Msg>[Aláírás/Aláírás] Ha csatolta az eseti meghatalmazást, akkor töltse ki a mezőt!  (Hibakód=&lt;M055&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>62</CalcId>
-            <Msg>A bejelentő azonosító hibás!   (Hibakód=&lt;842661/M052&gt;)</Msg>
+            <Msg>[Aláírás/Aláírás] A bejelentő azonosító hibás!   (Hibakód=&lt;M052&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
         <SearchFieldGroupId>120008</SearchFieldGroupId>
@@ -5008,6 +5048,7 @@
         <SearchFieldGroupId>120013</SearchFieldGroupId>
         <SearchFieldGroupId>120016</SearchFieldGroupId>
         <SearchFieldGroupId>120020</SearchFieldGroupId>
+        <SearchFieldGroupId>120027</SearchFieldGroupId>
         <ValuesList id="746911755" index="1">
             <List>utca=148</List>
             <List>út=150</List>
